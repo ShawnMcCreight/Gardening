@@ -1,0 +1,44 @@
+using Format;
+
+include "Types";
+include "Plants";
+
+readonly MyDocument Main.Documents.MainDocument = new;
+
+class MyDocument: DocumentEntry {
+  Constructor {
+    super.Constructor(#72e4f20c-261f-41e0-9f0d-ed5f35559c53#, "Plant Catalog");
+  }
+
+  override GetDocument = Document {
+    Paragraph {
+      ParAlignment: Center;
+      Bold;
+      TextHeight: 30pt;
+      SpaceAfter: 20pt;
+      Name;
+    };
+
+    foreach (var plant in Plants) {
+      Paragraph(null, [new(100%, TabTypes.Right, TabLeaders.Dot)]) {
+        plant.Name;
+        Tab;
+        DocFields.PageReference(plant.FactId);
+      };
+    }
+
+    SectionNextPage {
+      Footer: MarginBlock(0.5") {
+        Paragraph {
+          ParAlignment: Center;
+          DocFields.PageNumber;
+        };
+      };
+    };
+
+    foreach (var plant in Plants) {
+      plant.ShowPage;
+      PageBreak;
+    }
+  };
+}

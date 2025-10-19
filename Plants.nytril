@@ -1,0 +1,84 @@
+using LinkTypes;
+
+readonly namespace<Plant> Plants;
+
+AppleTree = new(#9ff659fd-a8f5-4453-8d21-6e2d1f9e48da#, "Apple Tree") {
+  Website("en.wikipedia.org/wiki/Apple");
+};
+
+ApricotTree = new(#cdfff85f-e5b8-41dd-8411-a30c2b525680#, "Apricot Tree");
+
+Barberry = new(#e8213152-7d76-44ba-a561-fdb44b63612c#, "Barberry");
+
+Blueberry = new(#feccf4f8-264f-49e3-b50f-ab650f8ed144#, "Blueberry");
+
+Boysenberry = new(#55fa4e9b-ee22-40cc-b4a0-27a209ec0381#, "Boysenberry");
+
+ButterflyBush = new(#2813eb7c-d3f5-402b-86b0-08e507fa8fc2#, "Butterfly Bush");
+
+Camelia = new(#1480ce48-c06c-4f2e-be4c-40fd36976a6b#, "Camelia");
+
+CherryBush = new(#e498fe74-6968-495a-857f-8203e6a8dda2#, "Cherry Bush");
+
+CherryTree = new(#eee34a1b-abab-460d-95ff-a9f053a5a2dd#, "Cherry Tree");
+
+Cypress = new(#e3de065a-5116-4974-8656-4c5d9cb3fd1a#, "Cypress");
+
+DogwoodTree = new(#233a158f-a81f-4580-8a4c-7c9b39693b19#, "Dogwood Tree");
+
+Elderflower = new(#9c2832b3-1cd7-4d32-bacc-fb0bf5f8686f#, "Elderflower");
+
+EverBaringRasberry = new(#a759261e-4795-4ddd-b212-db2e87ceb95c#, "Ever Baring Rasberry");
+
+Fern = new(#e1a99c59-5b0d-4587-a680-5d34af18a926#, "Fern");
+
+FigBush = new(#78bd356b-cdc1-4849-842e-7a145834b15d#, "Fig Bush");
+
+GreenOnions = new(#d260a33b-532d-4eeb-b2b6-61d2867430e0#, "Green Onions");
+
+HardyKiwi = new(#f7a9705d-3662-4593-b41f-de5a082db219#, "Hardy Kiwi");
+
+Hostas = new(#8645b18d-2d9e-43c8-a950-436dad38cc75#, "Hostas");
+
+Hycenta = new(#4b626f70-a821-481f-a542-7a0ee6805c04#, "Hycenta");
+
+Hydrangea = new(#fd388040-0684-4d16-9864-e70b02b3742d#, "Hydrangea");
+
+Lavender = new(#d07cbc8d-d6a6-45c9-8768-84b9b6b19b5d#, "Lavender");
+
+Liliac = new(#55a9696c-5170-4349-8337-f0796aef5bb5#, "Liliac");
+
+Mint = new(#721346d8-cbb1-4000-8922-0f159d450d74#, "Mint");
+
+MeyerLemonBush = new(#72f5d6d9-ddea-454a-8f99-235a23eaeba9#, "Meyer Lemon Bush");
+
+Oregano = new(#fa48eccf-5ca7-4fa2-8805-90e3276c8627#, "Oregano");
+
+Palm = new(#073cbc15-d45d-4116-a17c-b3b50307b74a#, "Palm");
+
+Peony = new(#d11d1cae-40d7-493e-8cff-677e664c66ea#, "Peony");
+
+RedCurrant = new(#fa25f539-dd3e-42f3-bcdc-0dce6c004406#, "Red Currant");
+
+RoseofSharron = new(#e7d31135-2da1-4766-9721-4f440049a37f#, "Rose of Sharron");
+
+Rosemary = new(#83bd3d10-14d5-4b98-adc9-0cb789494a3b#, "Rosemary");
+
+Roses = new(#47bde775-db9f-4716-a251-849205c9075a#, "Roses");
+
+Rhubarb = new(#b6afb6c5-242a-48c7-9ad2-f4b7fbde4d3d#, "Rhubarb");
+
+Sage = new(#a8a061b8-60a4-489c-b1bd-86b789a86efa#, "Sage");
+
+SeaGrass = new(#9d264364-e7b3-4cd0-bb4d-f3124badd5db#, "Sea Grass");
+
+SmokeBush = new(#c2512ef1-4234-490e-9c7f-c06ca557cb2c#, "Smoke Bush");
+
+Spurge = new(#1af73b93-b21c-4f45-8147-8e901a25a3db#, "Spurge");
+
+StJohnsWart = new(#512661ac-db54-428b-872e-9623cbbbe045#, "St. John's Wart");
+
+Thyme = new(#3c7433b9-4092-46a6-9cc8-cf0da02b9605#, "Thyme");
+
+Wisteria = new(#1ba608f0-7faa-4f26-8d1a-3d48410404d1#, "Wisteria");
+

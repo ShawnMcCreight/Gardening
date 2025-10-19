@@ -1,0 +1,34 @@
+using Format, LinkTypes;
+
+class Plant: Fact {
+  field string Name;
+
+  Constructor(Guid id, name) {
+    super.Constructor(id);
+    Name = name;
+  }
+
+  ShowPage = Block {
+    Paragraph {
+      DocFields.Anchor(FactId);
+      TextHeight: 18pt;
+      ParAlignment: Center;
+      Name;
+    };
+
+    var urls = FindFacts(URL);
+    if (urls is valid) {
+      Paragraph {
+        "References";
+      };
+      foreach (var url in urls) {
+        url;
+      }
+    }
+  };
+}
+
+Website(url) = {Link to new URL("https://" + url)};
+
+
+
