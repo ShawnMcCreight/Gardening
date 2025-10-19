@@ -19,7 +19,7 @@ class Plant: Fact {
     var urls = FindFacts(URL);
     if (urls is valid) {
       Paragraph {
-        "References";
+        "Links";
       };
       foreach (var url in urls) {
         url;
