@@ -1,7 +1,11 @@
-using Format, LinkTypes;
+using Format, LinkTypes, IO;
+
+
 
 class Plant: Fact {
   field string Name;
+  var          PicURL;
+  var Image    Picture;
 
   Constructor(Guid id, name) {
     super.Constructor(id);
@@ -16,6 +20,16 @@ class Plant: Fact {
       Name;
     };
 
+    Paragraph {
+//      ParAlignment: Center;
+      var pic = GetImage;
+      if (pic is valid) {
+        FitBox(pic, 5", 3"/*, new Edge(5pt, 0, Colors.LightGray)*/) {
+//          BorderRadius: 5pt;
+        }
+      }
+    };
+/*
     var urls = FindFacts(URL);
     if (urls is valid) {
       Paragraph {
@@ -25,10 +39,35 @@ class Plant: Fact {
         url;
       }
     }
+*/    
   };
+
+  void DownloadPicture(path) {
+    var request = new Net.HttpGet(PicURL);
+    var response = request.Send;
+    if (response.IsSuccessStatusCode) {
+      var data = response.ContentBlob;
+      Write(data, path);
+      Picture = new Image(data);
+    }
+  }
+
+  Image GetImage {
+    if (PicURL is valid and Picture is null) {
+      var name = Guid.FromHash(PicURL) as string;
+      var path = Folders.Source Folder("Pictures") FileName(name) Extensions.JPG;
+      if (FileExists(path))
+        Picture = new(path);
+      else
+        DownloadPicture(path);
+    }
+    return Picture;
+  }
 }
 
-Website(url) = {Link to new URL("https://" + url)};
+MainPicture(url) = {PicURL: url};
+
+Website(url) = {Link to new URL(url)};
 
 
 

@@ -19,15 +19,18 @@ class MyDocument: DocumentEntry {
       Name;
     };
 
-    foreach (var plant in Plants) {
+/*    foreach (var plant in Plants) {
       Paragraph(null, [new(100%, TabTypes.Right, TabLeaders.Dot)]) {
-        plant.Name;
+        Span {
+          plant.Name;
+          Action: new Action(ToAnchor, plant.FactId);
+        };
         Tab;
         DocFields.PageReference(plant.FactId);
       };
     }
-
-    SectionNextPage {
+*/
+/*    SectionNextPage {
       Footer: MarginBlock(0.5") {
         Paragraph {
           ParAlignment: Center;
@@ -35,9 +38,10 @@ class MyDocument: DocumentEntry {
         };
       };
     };
-
+*/
     foreach (var plant in Plants) {
       plant.ShowPage;
+      break;
       PageBreak;
     }
   };

@@ -3,6 +3,7 @@ using LinkTypes;
 readonly namespace<Plant> Plants;
 
 AppleTree = new(#9ff659fd-a8f5-4453-8d21-6e2d1f9e48da#, "Apple Tree") {
+  MainPicture("harvesttotable.com/wp-content/uploads/2009/07/Apple-tree-with-fruit1.jpg");
   Website("en.wikipedia.org/wiki/Apple");
 };
 
