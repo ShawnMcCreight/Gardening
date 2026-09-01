@@ -39,7 +39,7 @@ class Plant: Fact {
         url;
       }
     }
-*/    
+*/
   };
 
   void DownloadPicture(path) {
@@ -47,7 +47,7 @@ class Plant: Fact {
     var response = request.Send;
     if (response.IsSuccessStatusCode) {
       var data = response.ContentBlob;
-      Write(data, path);
+      WriteDocument(data, path);
       Picture = new Image(data);
     }
   }
